@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.0
+
+* Bug fix when selecting commits per date
+* GitRemoteRepository implemented
+* Commit filters
+
 ## 2.5.0
 
 * new blame() function that allows researchers to blame a file in a specific commit. It also allows the researcher to use between blaming the file _before_ or _after_ the current modificaiton
